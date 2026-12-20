@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.build/
+build/
+.DS_Store
+*.dmg
+*.zip
+.env
+*.p12
+*.pem
+Tickerbird-Backup*.json
+graphify-out/
+.claude/
+.swiftpm/
